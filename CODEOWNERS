@@ -1,0 +1,7 @@
+# Core functionality
+/src/app.py @0xTariq-dev
+/src/backend/database.py @0xTariq-dev
+/src/backend/routers/auth.py @0xTariq-dev
+
+# Frontend
+/src/static/ @0xTariq-dev
